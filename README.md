@@ -21,7 +21,7 @@
 
 | Profile system| Home | Show Details | Series with episodes |
 | :---: | :---: | :---: | :---: |
-| <img src="screenshots/profile.jpg" width="210" alt="MOME Home Dark Mode" /> | <img src="screenshots/mome.jpg" width="210" alt="MOME Movie Details" /> | <img src="screenshots/show.jpg" width="210" alt="MOME Choose Source Drawer" /> | <img src="screenshots/series.jpg" width="210" alt="MOME Settings Light Mode" /> |
+| <img src="screenshots/profile.jpg" width="300" alt="MOME Home Dark Mode" /> | <img src="screenshots/mome.jpg" width="300" alt="MOME Movie Details" /> | <img src="screenshots/show.jpg" width="300" alt="MOME Choose Source Drawer" /> | <img src="screenshots/series.jpg" width="300" alt="MOME Settings Light Mode" /> |
 
 ---
 | Anime Home| 4k Streaming | Browse as catagory | Support MOME |
