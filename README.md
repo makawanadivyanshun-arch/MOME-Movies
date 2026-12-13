@@ -1,7 +1,7 @@
 # MOME
 
 <p align="center">
-  <img src="app/src/main/res/drawable-nodpi/mome_typography_logo.webp" alt="MOME" height="56" />
+  <img src="Tv/file_00000000f2208211a85eb5854ecd8d1c.png" alt="MOME" height="56" />
 </p>
 
 <p align="center">
