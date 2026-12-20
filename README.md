@@ -1,7 +1,7 @@
 # MOME
 
-<p align="center">
-  <img src="Tv/file_00000000f2208211a85eb5854ecd8d1c.png" alt="MOME" height="150" />
+<p align="center"><img width="120" height="120" alt="247709" src="https://github.com/user-attachments/assets/a3806d60-ffe9-4a04-9176-34a437b40563" />
+
 </p>
 
 <p align="center">
