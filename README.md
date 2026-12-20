@@ -8,6 +8,11 @@
   <strong>A modern, native Android media streaming &amp; catalog app built with Kotlin and Jetpack Compose.</strong>
 </p>
 
+ <p align="center">
+  <a href="https://mome-movies.vercel.app/">
+    <img src="https://img.shields.io/badge/Download-MOME-3DDC84?style=for-the-badge&logo=android&logoColor=white" alt="Download MOME" />
+  </a>
+   
 <p align="center">
   <img src="https://img.shields.io/badge/Platform-Android-3DDC84?style=flat-square&logo=android&logoColor=white" alt="Platform Android" />
   <img src="https://img.shields.io/badge/Version-1.0.0%20(2009)-111111?style=flat-square" alt="Version 1.0.3" />
