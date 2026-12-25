@@ -64,6 +64,8 @@ dependencies {
     implementation("org.libtorrent4j:libtorrent4j:2.1.0-39")
     implementation("org.libtorrent4j:libtorrent4j-android-arm64:2.1.0-39")
     implementation("org.libtorrent4j:libtorrent4j-android-x86_64:2.1.0-39")
+    // Start.io SDK
+    implementation("com.startapp:inapp-sdk:6.+")
     // androidTestImplementation("androidx.test:core-ktx:1.6.1")
     // androidTestImplementation("androidx.test.ext:junit:1.2.1")
     // androidTestImplementation("androidx.test:runner:1.6.2")
